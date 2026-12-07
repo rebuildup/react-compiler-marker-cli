@@ -1,7 +1,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { globby } from "globby";
-import { checkFile, FileResult, FunctionResult } from "./checker.js";
+import { checkFile, FileResult } from "./checker.js";
 
 const VERSION = "1.0.0";
 
